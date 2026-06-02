@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontaktid — Lega Uksed OÜ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link" data-et="Avaleht" data-ru="Главная">Avaleht</a>
+      <div class="nav-dropdown">
+        <a href="siseuksed.html" class="nav-link" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+        <div class="dropdown-menu">
+          <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+          <a href="disain-siseuksed.html" data-et="Disain siseuksed" data-ru="Дизайн двери">Disain siseuksed</a>
+          <a href="saunauksed.html" data-et="Saunauksed" data-ru="Двери для сауны">Saunauksed</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="valisuksed.html" class="nav-link" data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+        <div class="dropdown-menu">
+          <a href="tulekindlad.html" data-et="Tulekindlad uksed" data-ru="Противопожарные двери">Tulekindlad uksed</a>
+          <a href="klaasuksed.html" data-et="Klaasuksed" data-ru="Стеклянные двери">Klaasuksed</a>
+          <a href="metallist.html" data-et="Metallist välisuksed" data-ru="Металлические двери">Metallist välisuksed</a>
+          <a href="korterite.html" data-et="Korterite välisuksed" data-ru="Квартирные двери">Korterite välisuksed</a>
+        </div>
+      </div>
+      <a href="trepid.html" class="nav-link" data-et="Trepid" data-ru="Лестницы">Trepid</a>
+      <a href="kontakt.html" class="nav-link active" data-et="Kontaktid" data-ru="Контакты">Kontaktid</a>
+    </nav>
+    <div class="header-controls">
+      <button class="lang-btn active" id="langET" onclick="setLang('et')">ET</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="langRU" onclick="setLang('ru')">RU</button>
+      <button class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <p class="breadcrumb">
+      <a href="index.html" data-et="Avaleht" data-ru="Главная">Avaleht</a> /
+      <span data-et="Kontaktid" data-ru="Контакты">Kontaktid</span>
+    </p>
+    <h1 data-et="Kontaktid" data-ru="Контакты">Kontaktid</h1>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="contact-inner">
+    <div class="contact-block reveal">
+      <h2 data-et="Võtke meiega ühendust" data-ru="Свяжитесь с нами">Võtke meiega ühendust</h2>
+
+      <div class="contact-item">
+        <div class="contact-item-label" data-et="Ettevõte" data-ru="Компания">Ettevõte</div>
+        <div class="contact-item-val">Lega Uksed OÜ</div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-label" data-et="Aadress" data-ru="Адрес">Aadress</div>
+        <div class="contact-item-val">Linnamäe 91<br>Tallinn, Eesti</div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-label" data-et="Telefon" data-ru="Телефон">Telefon</div>
+        <div class="contact-item-val">
+          <a href="tel:+37253030032">+372 5303 0032</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-item-label" data-et="E-post" data-ru="E-mail">E-post</div>
+        <div class="contact-item-val">
+          <a href="mailto:ukse.ok@gmail.com">ukse.ok@gmail.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-map-placeholder reveal">
+      <div class="map-icon"></div>
+      <span data-et="Linnamäe 91, Tallinn" data-ru="Линнамяэ 91, Таллинн">Linnamäe 91, Tallinn</span>
+    </div>
+  </div>
+</section>
+
+<!-- Gold divider CTA -->
+<section class="cta-strip">
+  <div class="cta-strip-inner">
+    <p data-et="Olete valmis oma unistuste uksed tellima?" data-ru="Готовы заказать двери своей мечты?">Olete valmis oma unistuste uksed tellima?</p>
+    <a href="tel:+37253030032" class="btn-primary" data-et="Helistage meile" data-ru="Позвоните нам">Helistage meile</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+      <p class="footer-tagline" data-et="Kvaliteet igas detailis" data-ru="Качество в каждой детали">Kvaliteet igas detailis</p>
+    </div>
+    <div class="footer-nav">
+      <span class="footer-nav-title" data-et="Tooted" data-ru="Товары">Tooted</span>
+      <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+      <a href="valisuksed.html" data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+      <a href="trepid.html" data-et="Trepid" data-ru="Лестницы">Trepid</a>
+    </div>
+    <div class="footer-contact">
+      <span class="footer-nav-title" data-et="Kontakt" data-ru="Контакт">Kontakt</span>
+      <p>Linnamäe 91, Tallinn, Eesti</p>
+      <a href="tel:+37253030032">+372 5303 0032</a>
+      <a href="mailto:ukse.ok@gmail.com">ukse.ok@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Lega Uksed OÜ</span>
+  </div>
+</footer>
+
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

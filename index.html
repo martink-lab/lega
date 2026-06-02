@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lega Uksed OÜ — Kvaliteetsed uksed ja trepid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link active" data-et="Avaleht" data-ru="Главная">Avaleht</a>
+      <div class="nav-dropdown">
+        <a href="siseuksed.html" class="nav-link" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+        <div class="dropdown-menu">
+          <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+          <a href="disain-siseuksed.html" data-et="Disain siseuksed" data-ru="Дизайн двери">Disain siseuksed</a>
+          <a href="saunauksed.html" data-et="Saunauksed" data-ru="Двери для сауны">Saunauksed</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="valisuksed.html" class="nav-link" data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+        <div class="dropdown-menu">
+          <a href="tulekindlad.html" data-et="Tulekindlad uksed" data-ru="Противопожарные двери">Tulekindlad uksed</a>
+          <a href="klaasuksed.html" data-et="Klaasuksed" data-ru="Стеклянные двери">Klaasuksed</a>
+          <a href="metallist.html" data-et="Metallist välisuksed" data-ru="Металлические двери">Metallist välisuksed</a>
+          <a href="korterite.html" data-et="Korterite välisuksed" data-ru="Квартирные двери">Korterite välisuksed</a>
+        </div>
+      </div>
+      <a href="trepid.html" class="nav-link" data-et="Trepid" data-ru="Лестницы">Trepid</a>
+      <a href="kontakt.html" class="nav-link" data-et="Kontaktid" data-ru="Контакты">Kontaktid</a>
+    </nav>
+    <div class="header-controls">
+      <button class="lang-btn active" id="langET" onclick="setLang('et')">ET</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="langRU" onclick="setLang('ru')">RU</button>
+      <button class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-grain"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-et="Käsitöö & Kvaliteet" data-ru="Мастерство & Качество">Käsitöö & Kvaliteet</p>
+    <h1 class="hero-title">
+      <span class="hero-title-line" data-et="Uksed mis" data-ru="Двери которые">Uksed mis</span>
+      <em class="hero-title-em" data-et="räägivad" data-ru="говорят о">räägivad</em>
+      <span class="hero-title-line" data-et="kvaliteedist" data-ru="качестве">kvaliteedist</span>
+    </h1>
+    <p class="hero-desc" data-et="Individuaalsed lahendused igale maitsele. Üle 1000 erineva spooni." data-ru="Индивидуальные решения для каждого вкуса. Более 1000 различных шпонов.">Individuaalsed lahendused igale maitsele. Üle 1000 erineva spooni.</p>
+    <div class="hero-cta">
+      <a href="kontakt.html" class="btn-primary" data-et="Küsi hinnapakkumist" data-ru="Запросить цену">Küsi hinnapakkumist</a>
+      <a href="siseuksed.html" class="btn-ghost" data-et="Vaata tooteid" data-ru="Смотреть товары">Vaata tooteid</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span class="scroll-line"></span>
+  </div>
+</section>
+
+<!-- ABOUT INTRO -->
+<section class="about-strip">
+  <div class="about-strip-inner">
+    <div class="about-strip-text">
+      <span class="section-eyebrow" data-et="Kes me oleme" data-ru="Кто мы">Kes me oleme</span>
+      <h2 class="section-title" data-et="Lega Uksed OÜ" data-ru="Lega Uksed OÜ">Lega Uksed OÜ</h2>
+      <p data-et="Meie peamine tegevusvaldkond põhineb individuaalsetel projektidel, tellimustel ja erilahendustel. Teada saades kliendi vajadusi, pakume me individuaalset lähenemist." data-ru="Наша основная деятельность основана на индивидуальных проектах, заказах и специальных решениях. Узнав потребности клиента, мы предлагаем индивидуальный подход.">Meie peamine tegevusvaldkond põhineb individuaalsetel projektidel, tellimustel ja erilahendustel. Teada saades kliendi vajadusi, pakume me individuaalset lähenemist.</p>
+      <p data-et="Iga ukse tootmine põhineb kogemustel, saavutustel ja oskustel, mis on kombineeritud kaasaegse puidutööstuse ja käsitöö ühendamisel. Me otsime alati uusi ideid ja arendusi oma tootmises." data-ru="Производство каждой двери основывается на опыте, достижениях и умениях, объединённых в сочетании современной деревообработки и ручного мастерства. Мы всегда ищем новые идеи для нашего производства.">Iga ukse tootmine põhineb kogemustel, saavutustel ja oskustel, mis on kombineeritud kaasaegse puidutööstuse ja käsitöö ühendamisel. Me otsime alati uusi ideid ja arendusi oma tootmises.</p>
+    </div>
+    <div class="about-strip-divider"></div>
+    <div class="about-strip-features">
+      <div class="feature-item">
+        <span class="feature-num">01</span>
+        <span class="feature-label" data-et="Konsultatsioon spetsialisti poolt" data-ru="Консультация специалиста">Konsultatsioon spetsialisti poolt</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">02</span>
+        <span class="feature-label" data-et="Lai materjalide valik" data-ru="Широкий выбор материалов">Lai materjalide valik</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">03</span>
+        <span class="feature-label" data-et="Üle 1000 erineva spooni" data-ru="Более 1000 видов шпона">Üle 1000 erineva spooni</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">04</span>
+        <span class="feature-label" data-et="Erinevate vitraažide võimalused" data-ru="Различные варианты витражей">Erinevate vitraažide võimalused</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">05</span>
+        <span class="feature-label" data-et="Mitte standardsed mõõdud" data-ru="Нестандартные размеры">Mitte standardsed mõõdud</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">06</span>
+        <span class="feature-label" data-et="Paindlikud hinnad" data-ru="Гибкие цены">Paindlikud hinnad</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">07</span>
+        <span class="feature-label" data-et="Kiire tarneaeg" data-ru="Быстрые сроки доставки">Kiire tarneaeg</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-num">08</span>
+        <span class="feature-label" data-et="Tootegarantii" data-ru="Гарантия на товар">Tootegarantii</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT CATEGORIES -->
+<section class="categories">
+  <div class="categories-inner">
+    <span class="section-eyebrow center" data-et="Meie tooted" data-ru="Наши товары">Meie tooted</span>
+    <h2 class="section-title center" data-et="Leia oma lahendus" data-ru="Найдите своё решение">Leia oma lahendus</h2>
+    <div class="cat-grid">
+      <a href="siseuksed.html" class="cat-card cat-card--large">
+        <div class="cat-card-bg cat-card-bg--1"></div>
+        <div class="cat-card-body">
+          <span class="cat-num">01</span>
+          <h3 data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</h3>
+          <p data-et="Klassikalised, disain- ja saunauksed" data-ru="Классические, дизайнерские и сауна">Klassikalised, disain- ja saunauksed</p>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="valisuksed.html" class="cat-card cat-card--large">
+        <div class="cat-card-bg cat-card-bg--2"></div>
+        <div class="cat-card-body">
+          <span class="cat-num">02</span>
+          <h3 data-et="Välisuksed" data-ru="Входные двери">Välisuksed</h3>
+          <p data-et="Tulekindlad, klaas-, metall- ja korterite uksed" data-ru="Противопожарные, стеклянные, металлические и квартирные">Tulekindlad, klaas-, metall- ja korterite uksed</p>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="trepid.html" class="cat-card">
+        <div class="cat-card-bg cat-card-bg--3"></div>
+        <div class="cat-card-body">
+          <span class="cat-num">03</span>
+          <h3 data-et="Trepid" data-ru="Лестницы">Trepid</h3>
+          <p data-et="Individuaalsed puidust trepilahendused" data-ru="Индивидуальные деревянные лестницы">Individuaalsed puidust trepilahendused</p>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US BANNER -->
+<section class="why-us">
+  <div class="why-us-inner">
+    <div class="why-us-text">
+      <span class="section-eyebrow" data-et="Miks meie?" data-ru="Почему мы?">Miks meie?</span>
+      <h2 data-et="Käsitöö kohtub kaasaegse tööstusega" data-ru="Мастерство встречает современное производство">Käsitöö kohtub kaasaegse tööstusega</h2>
+      <p data-et="Kombineerime traditsioonilise puusepameisterlikkuse tänapäevaste tootmistehnoloogiatega, et pakkuda teile parimaid ukselahendusi Eestis." data-ru="Мы объединяем традиционное столярное мастерство с современными производственными технологиями, чтобы предложить вам лучшие дверные решения в Эстонии.">Kombineerime traditsioonilise puusepameisterlikkuse tänapäevaste tootmistehnoloogiatega, et pakkuda teile parimaid ukselahendusi Eestis.</p>
+      <a href="kontakt.html" class="btn-primary" data-et="Võtke ühendust" data-ru="Свяжитесь с нами">Võtke ühendust</a>
+    </div>
+    <div class="why-us-stats">
+      <div class="stat">
+        <span class="stat-num">1000<sup>+</sup></span>
+        <span class="stat-label" data-et="Erinevat spooni" data-ru="Видов шпона">Erinevat spooni</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100<sup>%</sup></span>
+        <span class="stat-label" data-et="Individuaalne lähenemine" data-ru="Индивидуальный подход">Individuaalne lähenemine</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label" data-et="Disainivõimalusi" data-ru="Дизайнерских возможностей">Disainivõimalusi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+      <p class="footer-tagline" data-et="Kvaliteet igas detailis" data-ru="Качество в каждой детали">Kvaliteet igas detailis</p>
+    </div>
+    <div class="footer-nav">
+      <span class="footer-nav-title" data-et="Tooted" data-ru="Товары">Tooted</span>
+      <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+      <a href="valisuksed.html" data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+      <a href="trepid.html" data-et="Trepid" data-ru="Лестницы">Trepid</a>
+    </div>
+    <div class="footer-contact">
+      <span class="footer-nav-title" data-et="Kontakt" data-ru="Контакт">Kontakt</span>
+      <p>Linnamäe 91, Tallinn, Eesti</p>
+      <a href="tel:+37253030032">+372 5303 0032</a>
+      <a href="mailto:ukse.ok@gmail.com">ukse.ok@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Lega Uksed OÜ</span>
+  </div>
+</footer>
+
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

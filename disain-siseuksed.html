@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disain siseuksed — Lega Uksed OÜ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header id="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link" data-et="Avaleht" data-ru="Главная">Avaleht</a>
+      <div class="nav-dropdown">
+        <a href="siseuksed.html" class="nav-link active" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+        <div class="dropdown-menu">
+          <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+          <a href="disain-siseuksed.html" data-et="Disain siseuksed" data-ru="Дизайн двери">Disain siseuksed</a>
+          <a href="saunauksed.html" data-et="Saunauksed" data-ru="Двери для сауны">Saunauksed</a>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <a href="valisuksed.html" class="nav-link " data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+        <div class="dropdown-menu">
+          <a href="tulekindlad.html" data-et="Tulekindlad uksed" data-ru="Противопожарные двери">Tulekindlad uksed</a>
+          <a href="klaasuksed.html" data-et="Klaasuksed" data-ru="Стеклянные двери">Klaasuksed</a>
+          <a href="metallist.html" data-et="Metallist välisuksed" data-ru="Металлические двери">Metallist välisuksed</a>
+          <a href="korterite.html" data-et="Korterite välisuksed" data-ru="Квартирные двери">Korterite välisuksed</a>
+        </div>
+      </div>
+      <a href="trepid.html" class="nav-link " data-et="Trepid" data-ru="Лестницы">Trepid</a>
+      <a href="kontakt.html" class="nav-link " data-et="Kontaktid" data-ru="Контакты">Kontaktid</a>
+    </nav>
+    <div class="header-controls">
+      <button class="lang-btn active" id="langET" onclick="setLang('et')">ET</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" id="langRU" onclick="setLang('ru')">RU</button>
+      <button class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <p class="breadcrumb"><a href="index.html" data-et="Avaleht" data-ru="Главная">Avaleht</a> / <span data-et="Siseuksed / Disain siseuksed" data-ru="Внутренние двери / Дизайн-двери">Siseuksed / Disain siseuksed</span></p>
+    <h1 data-et="Disain siseuksed" data-ru="Дизайнерские двери">Disain siseuksed</h1>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="content-inner">
+    <span class="section-eyebrow reveal" data-et="Kunst ja käsitöö" data-ru="Искусство и мастерство">Kunst ja käsitöö</span>
+    <p class="section-intro reveal" data-et="Disain siseuksed on rohkem kui lihtsalt lävepakud — need on arhitektuurilised elemendid, mis annavad ruumile iseloomu." data-ru="Дизайнерские двери — это больше, чем просто перегородки. Это архитектурные элементы, придающие помещению характер.">Disain siseuksed on rohkem kui lihtsalt lävepakud — need on arhitektuurilised elemendid, mis annavad ruumile iseloomu.</p>
+    <div class="content-grid">
+      <div class="product-card reveal">
+        <div class="product-card-icon"></div>
+        <h3 data-et="Vitraažidega uksed" data-ru="Двери с витражами">Vitraažidega uksed</h3>
+        <p data-et="Käsitsi valmistatud vitraažid igas stiilis — klassikast kaasaegse kunstini." data-ru="Витражи ручной работы в любом стиле — от классики до современного искусства.">Käsitsi valmistatud vitraažid igas stiilis — klassikast kaasaegse kunstini.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-card-icon"></div>
+        <h3 data-et="Graveeeritud uksed" data-ru="Гравированные двери">Graveeeritud uksed</h3>
+        <p data-et="Täppislaseriga graveeritud mustrid ja kujutised luksuslikule välimusele." data-ru="Точная лазерная гравировка узоров и изображений для роскошного вида.">Täppislaseriga graveeritud mustrid ja kujutised luksuslikule välimusele.</p>
+      </div>
+      <div class="product-card reveal">
+        <div class="product-card-icon"></div>
+        <h3 data-et="Kombineeritud materjalid" data-ru="Комбинированные материалы">Kombineeritud materjalid</h3>
+        <p data-et="Puit, klaas ja metall ühes — ainulaadsed kombinatsioonid teie kodu jaoks." data-ru="Дерево, стекло и металл в одном — уникальные комбинации для вашего дома.">Puit, klaas ja metall ühes — ainulaadsed kombinatsioonid teie kodu jaoks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-main">LEGA UKSED</span>
+      <span class="logo-sub">OÜ</span>
+      <p class="footer-tagline" data-et="Kvaliteet igas detailis" data-ru="Качество в каждой детали">Kvaliteet igas detailis</p>
+    </div>
+    <div class="footer-nav">
+      <span class="footer-nav-title" data-et="Tooted" data-ru="Товары">Tooted</span>
+      <a href="siseuksed.html" data-et="Siseuksed" data-ru="Внутренние двери">Siseuksed</a>
+      <a href="valisuksed.html" data-et="Välisuksed" data-ru="Входные двери">Välisuksed</a>
+      <a href="trepid.html" data-et="Trepid" data-ru="Лестницы">Trepid</a>
+    </div>
+    <div class="footer-contact">
+      <span class="footer-nav-title" data-et="Kontakt" data-ru="Контакт">Kontakt</span>
+      <p>Linnamäe 91, Tallinn, Eesti</p>
+      <a href="tel:+37253030032">+372 5303 0032</a>
+      <a href="mailto:ukse.ok@gmail.com">ukse.ok@gmail.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Lega Uksed OÜ</span>
+  </div>
+</footer>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
